@@ -54,9 +54,14 @@ To make the notebook interactive and modular, two custom lookup functions were b
 * **Operational & Property Age Trends:** Whether a listing is `instant_bookable` has minimal effect on nightly rates or minimum nights. Grouping properties by `Construction year` (`2002–2009`, `2009–2015`, `2015–2022`) also shows that property age has little to no effect on pricing, review scores, or review counts.
 
 ---
+## Dataset
+* **Source:** (https://media.geeksforgeeks.org/wp-content/uploads/20240729174527/Airbnb_Open_Data.csv) [named Airbnb_Open_Data (1).csv]
+* **File Size / Dimensions:** ~102,599 rows × 26 columns
+---
 
 ##  Repository Structure
 
 ```text
 ├── Project3.ipynb              # Main Jupyter Notebook with full cleaning, markdown reasoning, and visualisations
+
 └── README.md                   # Project documentation
