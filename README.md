@@ -59,5 +59,4 @@ To make the notebook interactive and modular, two custom lookup functions were b
 
 ```text
 ├── Project3.ipynb              # Main Jupyter Notebook with full cleaning, markdown reasoning, and visualisations
-├── Airbnb_Open_Data (1).csv    # Raw dataset (102,599 rows × 26 columns)
 └── README.md                   # Project documentation
